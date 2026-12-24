@@ -175,8 +175,7 @@ export default function Page() {
       <header>
         <h1 className="text-2xl font-semibold">Student Photo Studio by Arif Billah, IT Officer - DAMM</h1>
         <p className="text-slate-600">
-          Face-centred, white background, 150 × 150 JPEG. Photos stay on this
-          device.
+          Face-centred, white background, 150 × 150
         </p>
       </header>
       <label
