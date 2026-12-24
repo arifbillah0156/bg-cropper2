@@ -173,7 +173,7 @@ export default function Page() {
   return (
     <main className="mx-auto max-w-6xl space-y-5 p-5">
       <header>
-        <h1 className="text-2xl font-semibold">ID Photo Studio</h1>
+        <h1 className="text-2xl font-semibold">Student Photo Studio by Arif Billah, IT Officer - DAMM</h1>
         <p className="text-slate-600">
           Face-centred, white background, 150 × 150 JPEG. Photos stay on this
           device.
